@@ -1,0 +1,2 @@
+model,macro_localization_f1,original_localization_f1,external_single_domain_macro_f1,external_macro_precision,external_macro_recall,channel_motion_f1,channel_motion_recall,time_scale_f1,time_scale_recall,combined_hard_f1,combined_hard_recall,boundary_f1,boundary_recall,fp_per_million,mean_iou
+experiment82_candidate,0.803136541255506,0.960208521526633,0.800801337222808,0.80327321124854,0.820098039215686,0.628900524991485,0.773161764705882,0.738221777714434,0.718382352941177,0.692901331428062,0.749264705882353,0.770310995008014,0.8125,7.63256564670139,0.732474645227709
