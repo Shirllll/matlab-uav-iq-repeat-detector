@@ -1,0 +1,27 @@
+# Private or generated research artifacts
+data/
+labels/
+backups/
+releases/
+checkpoints/
+logs/
+figures/
+*.partial*
+*.asv
+
+# MATLAB and OS state
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+.DS_Store
+Thumbs.db
+
+# Model files are private by default; only the four frozen public files pass.
+*.mat
+!models/experiment42/shift_summary_matcher.mat
+!models/experiment49/candidate_oof_gates.mat
+!models/experiment82/nested_interval_controller.mat
+!models/experiment82/robust_score_router.mat
+
